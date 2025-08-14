@@ -32,6 +32,7 @@ const styles = StyleSheet.create({
     titulo: {
         fontSize: 24,
         fontWeight: "bold",
-        marginTop: "20px"
+        marginTop: 20,
+        gap: 10,
     }
 })
